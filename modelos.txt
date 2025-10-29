@@ -1,0 +1,6 @@
+- Cascada
+- Iterativa
+- Esperial
+- Agil
+- DevOps
+- Modelos Hibridos
